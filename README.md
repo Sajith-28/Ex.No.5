@@ -1,53 +1,44 @@
 
 
-# EXP 5: Comparing Prompting Techniques Through Engineering Problem-Solving Scenarios
+# EXP 5: COMPARATIVE ANALYSIS OF DIFFERENT TYPES OF PROMPTING PATTERNS AND EXPLAIN WITH VARIOUS TEST SCENARIOS
+# Aim: 
+To test and compare how different pattern models respond to various prompts (broad or unstructured) versus basic prompts (clearer and more refined) across multiple scenarios.  Analyze the quality, accuracy, and depth of the generated responses 
 
-# Aim:To compare different prompting techniques and evaluate their effectiveness in solving real-world engineering problems by using a problem selected from a student's 3rd-year or final-year project work. 
+# AI Tools Required: 
+ChatGPT (or any AI tool with prompting capability)
 
-### AI Tools Required: 
+# Explanation: 
+### Prompt Types
+Naïve Prompt – Broad, unstructured, minimal guidance.
 
-# EXPERIMENT OVERVIEW
+Basic Prompt – Clear, structured, and detailed instructions with context.
 
-In this experiment, each student/team selects a genuine problem from their ongoing or completed 3rd-year or final-year engineering project.
-The same engineering problem is given to an AI system using different prompting techniques. Students then compare the responses based on relevance, accuracy, completeness, clarity, feasibility and usefulness.
-The purpose is not simply to obtain an AI-generated answer. Students must analyse how changing the prompting technique changes the quality of the solution.
+### Test Scenarios
 
-EXPERIMENT PROCEDURE
-Step 1 – Select the Engineering Problem
-Choose one genuine problem from the student's 3rd-year or final-year project.
-Step 2 – Write the Base Prompt
-Write a simple prompt describing the engineering problem without using advanced prompting techniques.
-Step 3 – Apply Different Prompting Techniques
-Rewrite the same problem using at least four different prompting techniques.
-For example:
-Technique 1 – Straightforward Prompt
-Suggest a method to detect crop diseases using computer vision.structure.
-Run Experiments with ChatGPT:
-Input the naïve prompt for each scenario and record the generated response.
-Then input the corresponding basic prompt and capture that response.
-Repeat this process for all selected scenarios to gather a full set of results.
-Evaluate Responses : 
-	Compare how ChatGPT performs when given naïve versus basic prompts and analyze the output based on Quality,Accuracy and Depth. Also analyse does ChatGPT consistently provide better results with basic prompts? Are there scenarios where naïve prompts work equally well?
-Deliverables:
-A table comparing ChatGPT's responses to naïve and basic prompts across all scenarios.
-Analysis of how prompt clarity impacts the quality, accuracy, and depth of ChatGPT’s outputs.
-Summary of findings with insights on how to structure prompts for optimal results when using ChatGPT.
+We use 4 scenarios:
 
-#**STUDENT SUBMISSION FORMAT**
-Each student/team should submit:
-Project title and problem statement
-Selected engineering scenario
-Base prompt
-Minimum four improved prompts using different techniques
-AI-generated outputs
-Comparison/evaluation table
-Analysis and observations
-Final selected prompting technique
-Refined/final prompt
-Engineering validation
+Creative Story Generation
 
-**Conclusion**
+Answering a Factual Question
 
-# OUTPUT
+Summarizing a Concept
 
-# RESULT: The prompt for the above said problem executed successfully
+Giving Advice/Recommendations
+
+
+
+<img width="385" height="131" alt="image" src="https://github.com/user-attachments/assets/fbcd8d50-d69e-4318-9994-99274a38d086" />
+
+
+# Outputs
+| **Scenario**              | **Naïve Prompt**               | **Naïve Output (Sample)**                                                                | **Basic Prompt**                                                                                                                          | **Basic Output (Sample)**                                                                                                         | **Evaluation**                                                     |
+| ------------------------- | ------------------------------ | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| **Creative Story**        | “Write a story about a robot.” | Short, generic story: *“A robot worked in a city and helped people every day.”*          | “Write a 300-word imaginative story about a robot in a futuristic factory, highlighting its emotions and struggles with humans.”          | Long, emotional story with setting, conflict, resolution. Describes robot’s feelings, human interactions, and futuristic context. | **Basic prompt** gives richer, detailed narrative with creativity. |
+| **Factual Question**      | “Tell me about IoT.”           | Simple definition: *“IoT means Internet of Things, connecting devices to the internet.”* | “Explain IoT in detail, including its definition, applications in manufacturing, and benefits for predictive maintenance.”                | Detailed explanation: definition, use cases in manufacturing, predictive maintenance, efficiency gains.                           | **Basic prompt** ensures accuracy, relevance, and depth.           |
+| **Summarization**         | “Summarize AI.”                | Broad, long explanation mixing history and uses.                                         | “Summarize Artificial Intelligence in about 150 words, covering definition, subfields (ML, NLP, CV), and industrial applications.”        | Concise, structured summary hitting all requested points within word limit.                                                       | **Basic prompt** produces focused, precise output.                 |
+| **Advice/Recommendation** | “Give advice for students.”    | Generic advice: *“Study hard, be focused, and don’t give up.”*                           | “Give 5 practical study tips for engineering students preparing for final exams, covering time management, revision, and stress control.” | Actionable tips: make schedules, practice past papers, take breaks, use group study, sleep well.                                  | **Basic prompt** provides useful, structured, practical advice.    |
+
+
+# Result
+
+The comparative analysis of different prompting patterns was executed successfully. The outputs confirmed that basic prompts consistently improve the quality, accuracy, and depth of responses compared to naïve prompts.
