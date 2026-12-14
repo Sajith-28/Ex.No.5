@@ -1,44 +1,195 @@
+# **EXPERIMENT 5**
 
+## **COMPARATIVE ANALYSIS OF DIFFERENT TYPES OF PROMPTING PATTERNS AND EXPLAIN WITH VARIOUS TEST SCENARIOS**
 
-# EXP 5: COMPARATIVE ANALYSIS OF DIFFERENT TYPES OF PROMPTING PATTERNS AND EXPLAIN WITH VARIOUS TEST SCENARIOS
-# Aim: 
-To test and compare how different pattern models respond to various prompts (broad or unstructured) versus basic prompts (clearer and more refined) across multiple scenarios.  Analyze the quality, accuracy, and depth of the generated responses 
+### **1. Aim**
 
-# AI Tools Required: 
-ChatGPT (or any AI tool with prompting capability)
+To study and compare different types of prompting patterns used in Generative AI and understand how they produce different outputs by testing them with various test scenarios.
 
-# Explanation: 
-### Prompt Types
-Naïve Prompt – Broad, unstructured, minimal guidance.
+### **2. Introduction**
 
-Basic Prompt – Clear, structured, and detailed instructions with context.
+Prompting is the process of giving instructions or questions to an AI model to generate the required output. A prompt helps the AI understand the user's intention and respond accordingly.
 
-### Test Scenarios
+Different prompting patterns are used to improve the accuracy, clarity, and quality of AI-generated responses. By changing the prompt structure, we can observe differences in the output.
 
-We use 4 scenarios:
+### **3. Types of Prompting Patterns**
 
-Creative Story Generation
+**1. Zero-Shot Prompting**
 
-Answering a Factual Question
+Zero-shot prompting means asking the AI to perform a task without providing any examples.
 
-Summarizing a Concept
+**Example:**
+```plaintext
+Prompt: Explain Artificial Intelligence in simple words.
+```
 
-Giving Advice/Recommendations
+**Expected Output:**
 
+Artificial Intelligence is a technology that enables machines to perform tasks that normally require human intelligence.
 
+**2. One-Shot Prompting**
 
-<img width="385" height="131" alt="image" src="https://github.com/user-attachments/assets/fbcd8d50-d69e-4318-9994-99274a38d086" />
+One-shot prompting provides one example to help the AI understand the expected format.
 
+**Example:**
+```plaintext
+Prompt:
+Convert the sentence into a question.
 
-# Outputs
-| **Scenario**              | **Naïve Prompt**               | **Naïve Output (Sample)**                                                                | **Basic Prompt**                                                                                                                          | **Basic Output (Sample)**                                                                                                         | **Evaluation**                                                     |
-| ------------------------- | ------------------------------ | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| **Creative Story**        | “Write a story about a robot.” | Short, generic story: *“A robot worked in a city and helped people every day.”*          | “Write a 300-word imaginative story about a robot in a futuristic factory, highlighting its emotions and struggles with humans.”          | Long, emotional story with setting, conflict, resolution. Describes robot’s feelings, human interactions, and futuristic context. | **Basic prompt** gives richer, detailed narrative with creativity. |
-| **Factual Question**      | “Tell me about IoT.”           | Simple definition: *“IoT means Internet of Things, connecting devices to the internet.”* | “Explain IoT in detail, including its definition, applications in manufacturing, and benefits for predictive maintenance.”                | Detailed explanation: definition, use cases in manufacturing, predictive maintenance, efficiency gains.                           | **Basic prompt** ensures accuracy, relevance, and depth.           |
-| **Summarization**         | “Summarize AI.”                | Broad, long explanation mixing history and uses.                                         | “Summarize Artificial Intelligence in about 150 words, covering definition, subfields (ML, NLP, CV), and industrial applications.”        | Concise, structured summary hitting all requested points within word limit.                                                       | **Basic prompt** produces focused, precise output.                 |
-| **Advice/Recommendation** | “Give advice for students.”    | Generic advice: *“Study hard, be focused, and don’t give up.”*                           | “Give 5 practical study tips for engineering students preparing for final exams, covering time management, revision, and stress control.” | Actionable tips: make schedules, practice past papers, take breaks, use group study, sleep well.                                  | **Basic prompt** provides useful, structured, practical advice.    |
+Example:
+Statement: You are a student.
+Question: Are you a student?
 
+Statement: She is a teacher.
+```
 
-# Result
+**Expected Output:**
 
-The comparative analysis of different prompting patterns was executed successfully. The outputs confirmed that basic prompts consistently improve the quality, accuracy, and depth of responses compared to naïve prompts.
+Is she a teacher?
+
+**3. Few-Shot Prompting**
+
+Few-shot prompting provides multiple examples before asking the AI to perform a task.
+
+**Example:**
+```plaintext
+Prompt:
+Classify the following messages as Positive or Negative.
+
+Example 1:
+Message: I love this product.
+Sentiment: Positive
+
+Example 2:
+Message: The service is very poor.
+Sentiment: Negative
+
+Now classify:
+Message: The product is excellent.
+```
+
+**Expected Output:**
+
+Sentiment: Positive
+
+**4. Chain-of-Thought Prompting**
+
+Chain-of-Thought prompting encourages the AI to solve a problem through intermediate reasoning steps.
+
+**Example:**
+```plaintext
+Prompt:
+A student has 5 books. He buys 3 more
+and gives 2 books to his friend.
+How many books does he have now?
+Explain the calculation step by step.
+```
+
+**Expected Output:**
+
+- Initially, the student has 5 books.
+- He buys 3 more: 5 + 3 = 8.
+- He gives away 2 books: 8 - 2 = 6.
+
+Final Answer: 6 books.
+
+**5. Role-Based Prompting**
+
+Role-based prompting assigns a specific role to the AI to generate responses from that perspective.
+
+**Example:**
+```plaintext
+Prompt:
+Act as a Python programming teacher.
+Explain what a loop is to a beginner.
+```
+
+**Expected Output:**
+
+A loop is used to execute a set of instructions repeatedly until a condition is satisfied.
+
+**6. Contextual Prompting**
+
+Contextual prompting provides background information to help the AI generate relevant answers.
+
+**Example:**
+```plaintext
+Prompt:
+I am a college student preparing for an interview.
+Explain five basic SQL interview questions
+with simple answers.
+```
+
+**Expected Output:**
+
+The AI provides five beginner-friendly SQL interview questions with answers.
+
+**7. Instruction-Based Prompting**
+
+Instruction-based prompting gives clear and specific instructions to the AI.
+
+**Example:**
+```plaintext
+Prompt:
+Write a paragraph about Machine Learning
+in exactly 50 words using simple English.
+```
+
+**Expected Output:**
+
+A 50-word paragraph explaining Machine Learning in simple English.
+
+**8. Output Format Prompting**
+
+Output format prompting specifies how the generated answer should be presented.
+
+**Example:**
+```plaintext
+Prompt:
+Explain the advantages of Python in a table
+with two columns: Advantage and Explanation.
+```
+
+**Expected Output:**
+
+| Advantage | Explanation |
+|---|---|
+| Easy to learn | Simple syntax |
+| Flexible | Supports many applications |
+| Libraries | Provides useful built-in and external libraries |
+
+### **4. Test Scenarios**
+
+The following test scenarios are used to compare the performance of different prompting patterns.
+
+| Test Case | Prompting Pattern | Test Scenario | Expected Result |
+|---|---|---|---|
+| TC01 | Zero-Shot | Explain AI | Basic explanation |
+| TC02 | One-Shot | Convert a statement into a question | Follows the given example |
+| TC03 | Few-Shot | Classify customer reviews | Correct sentiment classification |
+| TC04 | Chain-of-Thought | Solve a mathematical problem | Correct answer with reasoning |
+| TC05 | Role-Based | Explain Python as a teacher | Beginner-friendly explanation |
+| TC06 | Contextual | Prepare SQL interview questions | Relevant interview questions |
+| TC07 | Instruction-Based | Write exactly 50 words | Follows word limit |
+| TC08 | Output Format | Generate information in a table | Correct table format |
+
+### **5. Comparative Analysis**
+
+| Prompting Pattern | Examples Required | Main Purpose | Output Quality |
+|---|---|---|---|
+| Zero-Shot | No | Direct task execution | Depends on prompt clarity |
+| One-Shot | One | Understand expected format | Good |
+| Few-Shot | Multiple | Learn patterns from examples | Good consistency |
+| Chain-of-Thought | No fixed number | Solve complex problems | Better structured reasoning |
+| Role-Based | No | Generate role-specific responses | More relevant |
+| Contextual | Background information | Provide context-aware answers | More relevant |
+| Instruction-Based | No | Follow specific instructions | More controlled |
+| Output Format | No | Generate structured output | Better formatting |
+
+### **6. Result**
+
+Different prompting patterns were tested using various scenarios. The experiment showed that prompt structure plays an important role in determining the quality, accuracy, and presentation of AI-generated responses. Few-shot prompting helped maintain consistency, role-based prompting generated relevant responses, and output format prompting produced structured answers.
+
+### **7. Conclusion**
+
+Thus, the comparative analysis of different prompting patterns was successfully performed. Various test scenarios were executed to understand how different prompting techniques influence AI responses. The experiment helped identify the importance of selecting the appropriate prompting pattern based on the task requirements.
